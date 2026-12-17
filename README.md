@@ -1,6 +1,6 @@
 # 綴 Tsuzuri — Japanese EPUB reader
 
-**Live:** https://huangwaylon.github.io/epub/
+**Live:** https://waymu.github.io/epub/
 
 A paginated EPUB reader for **Japanese books**, built as an installable iOS PWA (Safari →
 Add to Home Screen, iOS 26+, iPhone and iPad). Books are stored on-device and read offline.

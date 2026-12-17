@@ -4,7 +4,7 @@ A **paginated EPUB reader for Japanese books**, built as an **installable iOS PW
 (Safari → Add to Home Screen, iOS 26+, iPhone + iPad, primarily **iPad landscape**).
 Offline, paginated like Apple Books, vertical 縦書き support, **10ten-style
 tap-to-define**, highlights and bookmarks. Fully client-side; deployed to GitHub Pages at
-https://huangwaylon.github.io/epub/ ([docs/deployment.md](docs/deployment.md)).
+https://waymu.github.io/epub/ ([docs/deployment.md](docs/deployment.md)).
 
 > This file is the orientation map. Depth lives in [`docs/`](docs/); task procedures live
 > in [`.claude/skills/`](.claude/skills/). Read the subsystem doc before changing it.

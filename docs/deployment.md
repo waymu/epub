@@ -1,7 +1,7 @@
 # Deployment & CI — GitHub Pages
 
 Tsuzuri is a static, backend-free PWA served by GitHub Pages at
-**https://huangwaylon.github.io/epub/**. A push to `main` (or a manual `workflow_dispatch`)
+**https://waymu.github.io/epub/**. A push to `main` (or a manual `workflow_dispatch`)
 type-checks, tests, builds and deploys it through `.github/workflows/deploy.yml`; a failing
 check or test stops the deploy.
 

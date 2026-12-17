@@ -19,7 +19,7 @@ import {
 const OUT = 'public/books'
 const OPF_NS = 'http://www.idpf.org/2007/opf'
 /** The `tsuzuri:` metadata prefix (EPUB 3 requires undeclared prefixes to be declared). */
-const TSUZURI_PREFIX = 'tsuzuri: https://huangwaylon.github.io/epub/vocab#'
+const TSUZURI_PREFIX = 'tsuzuri: https://waymu.github.io/epub/vocab#'
 /** JPEGs above this are re-encoded (publisher art is often 300 dpi, near-lossless). */
 const JPEG_MAX_BYTES = 400_000
 /** Fixed zip timestamps so an unchanged book keeps its SHA-256 (= its library id). Local
